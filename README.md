@@ -178,6 +178,7 @@
 ### Developer APIs & Platforms
 | Link | Free Models | Limits |
 | --- | --- | --- |
+| [assetfeed.com/models](https://assetfeed.com/models) | `assetfeed-embed-v1`, `assetfeed-rerank-v1`, `assetfeed-ocr-v1` | Free tier: 100 credits a month; embeddings and OCR are OpenAI-compatible |
 | [console.groq.com](https://console.groq.com/playground) | | |
 | [ai.google.dev](https://ai.google.dev) | | |
 | [platform.deepseek.com](https://platform.deepseek.com) | | |
