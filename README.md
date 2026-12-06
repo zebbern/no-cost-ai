@@ -179,6 +179,7 @@
 | Link | Free Models | Limits |
 | --- | --- | --- |
 | [console.groq.com](https://console.groq.com/playground) | | |
+| [aethercomputee.com](https://aethercomputee.com) |`deepseek-v4.1-flash`, `glm-5.3-flash`, `mimo-2.6-flash`, `gpt-6-luna`, `claude-fable-5.2`|5M tokens/day (50M/mo) + 20 req/day Fable 5.2, no card|
 | [ai.google.dev](https://ai.google.dev) | | |
 | [platform.deepseek.com](https://platform.deepseek.com) | | |
 | [www.together.ai](https://www.together.ai) | | |
