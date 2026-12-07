@@ -160,6 +160,7 @@
 | [app.pixverse.ai](https://app.pixverse.ai) | PixVerse video | 50-60 per day, 540p or 750p output, with Watermark |
 | [ideogram.ai](https://ideogram.ai) | `ideogram-3.0`, `ideogram-3.0-turbo` | 10 credits per week (40 images per week), with Watermark |
 | [genmo.ai](https://www.genmo.ai) | `mochi-1` | 50 credits per month, with Watermark |
+| [kling.ai](https://kling.ai) | Kling video & image generation models | Free monthly credits on signup, with Watermark |
 
 ### Voice & Music
 | Link | Free Models | Limits |
