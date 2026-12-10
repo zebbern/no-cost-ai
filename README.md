@@ -58,6 +58,7 @@
 | [artificialanalysis.ai](https://artificialanalysis.ai/) | Intelligence of leading AI models based on their independent evaluations|
 | [yupp.ai/leaderboard](https://yupp.ai/leaderboard) | Based on User Feedback from Feedback from Yupp.ai Usage|
 | [lmarena.ai/leaderboard](https://lmarena.ai/leaderboard) | Based on Crowd Sourced Voting |
+| [free-llm-leaderboard](https://leaderboard-mirror.enzonic.dev/) | Free LLM APIs measured for agents: verified free tiers, rate limits, tool-calling loop tests ([data](https://github.com/musebyforest/free-llm-leaderboard)) |
 
 
 ---
