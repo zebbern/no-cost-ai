@@ -15,7 +15,7 @@
 ![No Sign Up Required](https://img.shields.io/badge/No--Signup--Required-darkgreen)
 | Topic | Links |
 | --- | --- |
-| [💬 Chat](#chat-interfaces)| 21
+| [💬 Chat](#chat-interfaces)| 22
 | [🎞️ Media](#media-generation)| 5
 | [🗣️ Voice](#voice--music)| 3
 | [🔧 APIs](#developer-apis--platforms) | 4
@@ -90,7 +90,7 @@
 | [gemini.google.com](https://gemini.google.com) | `gemini-2.5-fast` | `32,000 tokens`, `5-10 prompts` per day, No Image-File-Audio-Generation |
 | [copilot.microsoft.com](https://copilot.microsoft.com) | `gpt-5` | Unlimited, `1` image per day|
 | [theoldllm.vercel.app](https://theoldllm.vercel.app/) | Unknown | Unknown |
-
+| [taptoagent.com/agents.html](https://taptoagent.com/agents.html) | Curated free no-signup AI agents & chat tools | Varies by tool |
 
 
 
